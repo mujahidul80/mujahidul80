@@ -22,12 +22,16 @@
 
 | Project | Type | Description | Live Demo / Repo |
 | :--- | :--- | :--- | :--- |
+| **🛍️ [Idea Mart (Next.js + POS)](https://github.com/mujahidul80/idea-mart-nodejs)** | Full-Stack E-Commerce | Next.js 16, Prisma & MySQL e-commerce platform with Admin Dashboard, POS terminal, Flash Deals & Order Tracking | [🚀 View Repo](https://github.com/mujahidul80/idea-mart-nodejs) |
+| **🤖 [IdeaMart E-Commerce AI](https://github.com/mujahidul80/ideamart-ecommerce-ai)** | AI E-Commerce | E-commerce storefront with AI-based auto reply, smart product catalog & order tracking | [🚀 View Repo](https://github.com/mujahidul80/ideamart-ecommerce-ai) |
 | **🚀 [Starfighter 3D](https://github.com/mujahidul80/starfighter-3d-space-shooter)** | 3D WebGL Game | Fast-paced space combat arcade shooter with asteroid fields, power-ups & dreadnought bosses | [🎮 Play Live](https://mujahidul80.github.io/starfighter-3d-space-shooter/) |
 | **🏗️ [SkyBuild 3D](https://github.com/mujahidul80/skybuild-3d-tower-crane-simulator)** | 3D WebGL Game | Tower Crane & Construction Simulator with realistic pendulum cable physics, laser guides & contracts | [🎮 Play Live](https://mujahidul80.github.io/skybuild-3d-tower-crane-simulator/) |
 | **🏡 [3D Village Portfolio](https://github.com/mujahidul80/3d-low-poly-village-portfolio)** | 3D WebGL Diorama | Interactive Three.js low-poly village with character navigation, day/night cycles & glassmorphic HUD | [🌐 Explore 3D](https://mujahidul80.github.io/3d-low-poly-village-portfolio/) |
 | **⚡ [Ai2Psd_Pro](https://github.com/mujahidul80/Ai2Psd_Pro)** | Design Automation | The ultimate vector-to-layered PSD converter script for Adobe Illustrator with nested group preservation | [📦 Inspect Code](https://github.com/mujahidul80/Ai2Psd_Pro) |
+| **🖼️ [MI Photocard](https://github.com/mujahidul80/mi-photocard)** | Creative Web Tool | Custom photocard & social media graphic generator web application | [🚀 View Repo](https://github.com/mujahidul80/mi-photocard) |
 | **🛒 [6Valley E-Commerce](https://github.com/mujahidul80/Ecommerce-Website-Home-page-Design)** | Web Platform | High-performance responsive e-commerce web platform built with Angular & Tailwind CSS | [🚀 View Repo](https://github.com/mujahidul80/Ecommerce-Website-Home-page-Design) |
 | **⛽ [Fuel Availability Tracker](https://github.com/mujahidul80/fuel-pump-availability-tracker)** | Web Utility | Real-time crowdsourced fuel station availability & price tracking platform | [⛽ View Repo](https://github.com/mujahidul80/fuel-pump-availability-tracker) |
+| **🎨 [Mujahidul Portfolio Theme](https://github.com/mujahidul80/mujahidul-portfolio-theme)** | Blogger XML Theme | Custom portfolio theme integrating GitHub API, Behance RSS & 3-Way Theme Engine | [🚀 View Repo](https://github.com/mujahidul80/mujahidul-portfolio-theme) |
 
 ---
 
