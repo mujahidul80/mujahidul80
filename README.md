@@ -22,6 +22,7 @@
 
 | Project | Type | Description | Live Demo / Repo |
 | :--- | :--- | :--- | :--- |
+| **🖥️ [Star Tech E-Commerce](https://star-tech-ecommerce.vercel.app)** | Full-Stack E-Commerce | Next.js 16, Prisma & SQLite tech store with Interactive PC Builder, Product Compare, Cart/Checkout & Full Admin Panel | [🌐 Live Demo](https://star-tech-ecommerce.vercel.app) |
 | **🛍️ [Idea Mart (Next.js + POS)](https://github.com/mujahidul80/idea-mart-nodejs)** | Full-Stack E-Commerce | Next.js 16, Prisma & MySQL e-commerce platform with Admin Dashboard, POS terminal, Flash Deals & Order Tracking | [🚀 View Repo](https://github.com/mujahidul80/idea-mart-nodejs) |
 | **🤖 [IdeaMart E-Commerce AI](https://github.com/mujahidul80/ideamart-ecommerce-ai)** | AI E-Commerce | E-commerce storefront with AI-based auto reply, smart product catalog & order tracking | [🚀 View Repo](https://github.com/mujahidul80/ideamart-ecommerce-ai) |
 | **🚀 [Starfighter 3D](https://github.com/mujahidul80/starfighter-3d-space-shooter)** | 3D WebGL Game | Fast-paced space combat arcade shooter with asteroid fields, power-ups & dreadnought bosses | [🎮 Play Live](https://mujahidul80.github.io/starfighter-3d-space-shooter/) |
