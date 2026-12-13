@@ -22,7 +22,7 @@
 
 | Project | Type | Description | Live / Repo |
 | :--- | :--- | :--- | :--- |
-| **⚡ [SiteSnap](https://improved-lcd-useful-cleaner.trycloudflare.com)** | Full-Stack Web Tool | Offline-capable website frontend cloner using Playwright, React, Express & Tailwind CSS with sandboxed live preview & ZIP export | [🌐 Live Demo](https://improved-lcd-useful-cleaner.trycloudflare.com) • [Repo](https://github.com/mujahidul80/sitesnap) |
+| **⚡ [SiteSnap](https://sitesnap-taupe.vercel.app/)** | Full-Stack Web Tool | Offline-capable website frontend cloner using Playwright, React, Express & Tailwind CSS with sandboxed live preview & ZIP export | [🌐 Live Demo](https://sitesnap-taupe.vercel.app/) • [Repo](https://github.com/mujahidul80/sitesnap) |
 | **🖥️ [Star Tech E-Commerce](https://star-tech-ecommerce.vercel.app)** | Full-Stack E-Commerce | Next.js 16, Prisma & SQLite tech store with Interactive PC Builder, Product Compare, Cart/Checkout & Full Admin Panel | [🌐 Live Demo](https://star-tech-ecommerce.vercel.app) |
 | **🏛️ [First Capital Chuadanga](https://first-capital-chuadanga.vercel.app)** | Web Platform | Modern web application for First Capital Chuadanga deployed on Vercel | [🌐 Live Demo](https://first-capital-chuadanga.vercel.app) |
 | **🛍️ [Idea Mart (Next.js + POS)](https://idea-mart-nodejs.vercel.app)** | Full-Stack E-Commerce | Next.js 16, Prisma & MySQL e-commerce platform with Admin Dashboard, POS terminal, Flash Deals & Order Tracking | [🌐 Live Demo](https://idea-mart-nodejs.vercel.app) • [Repo](https://github.com/mujahidul80/idea-mart-nodejs) |
