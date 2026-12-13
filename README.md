@@ -18,7 +18,7 @@
 
 </div>
 
-## 🌟 Featured Projects & Simulations (13)
+## 🌟 Featured Projects & Simulations (14)
 
 | # | Project | Type | Description | Live / Repo |
 | :---: | :--- | :--- | :--- | :--- |
@@ -30,11 +30,12 @@
 | 6 | **🖼️ [MI Photocard](https://mi-photocard.vercel.app)** | Creative Web Tool | Custom photocard & social media graphic generator web application | [🌐 Live Demo](https://mi-photocard.vercel.app) • [Repo](https://github.com/mujahidul80/mi-photocard) |
 | 7 | **🛒 [6Valley E-Commerce](https://ecommerce-website-home-page-design.vercel.app)** | Web Platform | High-performance responsive e-commerce web platform built with Angular 21, Tailwind CSS v4 & Material Design | [🌐 Live Demo](https://ecommerce-website-home-page-design.vercel.app) • [Repo](https://github.com/mujahidul80/Ecommerce-Website-Home-page-Design) |
 | 8 | **⛽ [Fuel Availability Tracker](https://fuel-pump-availability-tracker2.vercel.app/)** | Web Utility | Real-time crowdsourced fuel station availability & petrol pump status tracker | [🌐 Live Demo](https://fuel-pump-availability-tracker2.vercel.app/) • [Repo](https://github.com/mujahidul80/fuel-pump-availability-tracker) |
-| 9 | **🚀 [Starfighter 3D](https://mujahidul80.github.io/starfighter-3d-space-shooter/)** | 3D WebGL Game | 60 FPS space combat arcade shooter built with Three.js & Tailwind CSS | [🎮 Play Live](https://mujahidul80.github.io/starfighter-3d-space-shooter/) • [Repo](https://github.com/mujahidul80/starfighter-3d-space-shooter) |
-| 10 | **🏗️ [SkyBuild 3D](https://mujahidul80.github.io/skybuild-3d-tower-crane-simulator/)** | 3D WebGL Game | Tower Crane & Construction Simulator with realistic pendulum cable physics, laser guides & contracts | [🎮 Play Live](https://mujahidul80.github.io/skybuild-3d-tower-crane-simulator/) • [Repo](https://github.com/mujahidul80/skybuild-3d-tower-crane-simulator) |
-| 11 | **🏡 [3D Village Portfolio](https://mujahidul80.github.io/3d-low-poly-village-portfolio/)** | 3D WebGL Diorama | Interactive Three.js low-poly village with character navigation, day/night cycles & glassmorphic HUD | [🌐 Explore 3D](https://mujahidul80.github.io/3d-low-poly-village-portfolio/) • [Repo](https://github.com/mujahidul80/3d-low-poly-village-portfolio) |
-| 12 | **⚡ [Ai2Psd_Pro](https://github.com/mujahidul80/Ai2Psd_Pro)** | Design Automation | Vector-to-layered PSD converter script for Adobe Illustrator (CS6–2026+) with 1-click Windows installer | [📦 View Repo](https://github.com/mujahidul80/Ai2Psd_Pro) |
-| 13 | **🎨 [Mujahidul Portfolio Theme](https://github.com/mujahidul80/mujahidul-portfolio-theme)** | Blogger XML Theme | Custom portfolio theme integrating GitHub API, Behance RSS, 3-Way Theme Engine & Mobile UX | [📦 View Repo](https://github.com/mujahidul80/mujahidul-portfolio-theme) |
+| 9 | **💳 [e-FuelCard](https://mujahidul80.github.io/e-FuelCard/)** | Digital GovTech App | Bilingual (BN/EN) digital fuel allocation & QR e-Card platform with NID/OTP login, 3-step application wizard & Leaflet pump map (Next.js 16 + TypeScript) | [🌐 Live Demo](https://mujahidul80.github.io/e-FuelCard/) • [Repo](https://github.com/mujahidul80/e-FuelCard) |
+| 10 | **🚀 [Starfighter 3D](https://mujahidul80.github.io/starfighter-3d-space-shooter/)** | 3D WebGL Game | 60 FPS space combat arcade shooter built with Three.js & Tailwind CSS | [🎮 Play Live](https://mujahidul80.github.io/starfighter-3d-space-shooter/) • [Repo](https://github.com/mujahidul80/starfighter-3d-space-shooter) |
+| 11 | **🏗️ [SkyBuild 3D](https://mujahidul80.github.io/skybuild-3d-tower-crane-simulator/)** | 3D WebGL Game | Tower Crane & Construction Simulator with realistic pendulum cable physics, laser guides & contracts | [🎮 Play Live](https://mujahidul80.github.io/skybuild-3d-tower-crane-simulator/) • [Repo](https://github.com/mujahidul80/skybuild-3d-tower-crane-simulator) |
+| 12 | **🏡 [3D Village Portfolio](https://mujahidul80.github.io/3d-low-poly-village-portfolio/)** | 3D WebGL Diorama | Interactive Three.js low-poly village with character navigation, day/night cycles & glassmorphic HUD | [🌐 Explore 3D](https://mujahidul80.github.io/3d-low-poly-village-portfolio/) • [Repo](https://github.com/mujahidul80/3d-low-poly-village-portfolio) |
+| 13 | **⚡ [Ai2Psd_Pro](https://github.com/mujahidul80/Ai2Psd_Pro)** | Design Automation | Vector-to-layered PSD converter script for Adobe Illustrator (CS6–2026+) with 1-click Windows installer | [📦 View Repo](https://github.com/mujahidul80/Ai2Psd_Pro) |
+| 14 | **🎨 [Mujahidul Portfolio Theme](https://github.com/mujahidul80/mujahidul-portfolio-theme)** | Blogger XML Theme | Custom portfolio theme integrating GitHub API, Behance RSS, 3-Way Theme Engine & Mobile UX | [📦 View Repo](https://github.com/mujahidul80/mujahidul-portfolio-theme) |
 
 ---
 
