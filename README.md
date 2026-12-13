@@ -22,6 +22,7 @@
 
 | Project | Type | Description | Live Demo / Repo |
 | :--- | :--- | :--- | :--- |
+| **⚡ [SiteSnap](https://github.com/mujahidul80/sitesnap)** | Full-Stack Web Tool | Offline-capable website frontend cloner using Playwright, React, Express & Tailwind CSS with sandboxed live preview & ZIP export | [🚀 View Repo](https://github.com/mujahidul80/sitesnap) |
 | **🖥️ [Star Tech E-Commerce](https://star-tech-ecommerce.vercel.app)** | Full-Stack E-Commerce | Next.js 16, Prisma & SQLite tech store with Interactive PC Builder, Product Compare, Cart/Checkout & Full Admin Panel | [🌐 Live Demo](https://star-tech-ecommerce.vercel.app) |
 | **🛍️ [Idea Mart (Next.js + POS)](https://github.com/mujahidul80/idea-mart-nodejs)** | Full-Stack E-Commerce | Next.js 16, Prisma & MySQL e-commerce platform with Admin Dashboard, POS terminal, Flash Deals & Order Tracking | [🚀 View Repo](https://github.com/mujahidul80/idea-mart-nodejs) |
 | **🤖 [IdeaMart E-Commerce AI](https://github.com/mujahidul80/ideamart-ecommerce-ai)** | AI E-Commerce | E-commerce storefront with AI-based auto reply, smart product catalog & order tracking | [🚀 View Repo](https://github.com/mujahidul80/ideamart-ecommerce-ai) |
