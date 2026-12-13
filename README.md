@@ -35,7 +35,7 @@
 | 11 | **🏗️ [SkyBuild 3D](https://github.com/mujahidul80/skybuild-3d-tower-crane-simulator)** | 3D WebGL Game | Tower Crane & Construction Simulator with realistic pendulum cable physics, laser guides & contracts | [🎮 Play Live](https://mujahidul80.github.io/skybuild-3d-tower-crane-simulator/) |
 | 12 | **🏡 [3D Village Portfolio](https://github.com/mujahidul80/3d-low-poly-village-portfolio)** | 3D WebGL Diorama | Interactive Three.js low-poly village with character navigation, day/night cycles & glassmorphic HUD | [🌐 Explore 3D](https://mujahidul80.github.io/3d-low-poly-village-portfolio/) |
 | 13 | **⚡ [Ai2Psd_Pro](https://github.com/mujahidul80/Ai2Psd_Pro)** | Design Automation | Vector-to-layered PSD converter script for Adobe Illustrator (CS6–2026+) with 1-click Windows installer | [📦 View Repo](https://github.com/mujahidul80/Ai2Psd_Pro) |
-| 14 | **🎨 [Mujahidul Portfolio Theme](https://github.com/mujahidul80/mujahidul-portfolio-theme)** | Blogger XML Theme | Custom portfolio theme integrating GitHub API, Behance RSS, 3-Way Theme Engine & Mobile UX | [📦 View Repo](https://github.com/mujahidul80/mujahidul-portfolio-theme) |
+| 14 | **🎨 [Mujahidul Portfolio Theme](https://mujahidulib.blogspot.com)** | Blogger XML Theme | Custom portfolio theme integrating GitHub API, Behance RSS, 3-Way Theme Engine & Mobile UX | [🌐 Live Demo](https://mujahidulib.blogspot.com) |
 
 ---
 
