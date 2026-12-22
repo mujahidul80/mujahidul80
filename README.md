@@ -36,9 +36,19 @@
 | 12 | **🚀 [Starfighter 3D](https://github.com/mujahidul80/starfighter-3d-space-shooter)** | 3D WebGL Game | 60 FPS space combat arcade shooter built with Three.js & Tailwind CSS | [🎮 Play Live](https://mujahidul80.github.io/starfighter-3d-space-shooter/) |
 | 13 | **🏗️ [SkyBuild 3D](https://github.com/mujahidul80/skybuild-3d-tower-crane-simulator)** | 3D WebGL Game | Tower Crane & Construction Simulator with realistic pendulum cable physics, laser guides & contracts | [🎮 Play Live](https://mujahidul80.github.io/skybuild-3d-tower-crane-simulator/) |
 | 14 | **🏡 [3D Village Portfolio](https://github.com/mujahidul80/3d-low-poly-village-portfolio)** | 3D WebGL Diorama | Interactive Three.js low-poly village with character navigation, day/night cycles & glassmorphic HUD | [🌐 Explore 3D](https://mujahidul80.github.io/3d-low-poly-village-portfolio/) |
-| 15 | **📦 [MI Packaging Pro](https://github.com/mujahidul80/MI_Packaging_Pro)** | Design Automation | All-in-one packaging dieline, Layout Builder Line Layer, 3D carton/foil mockup, QR/barcode & prepress suite for Adobe Illustrator | [📦 View Repo](https://github.com/mujahidul80/MI_Packaging_Pro) |
+| 15 | **📦 [MI Packaging Pro](https://github.com/mujahidul80/MI_Packaging_Pro_Releases)** | Design Automation | 538+ packaging dielines, Foil Line Layer (LINE/Work + 100K eye mark), 3D Pizza/Mailer lid animation & 4K MP4, QR/barcode & 58-palette Colour Lab for Adobe Illustrator (2019–2026+) | [⚡ View & Install](https://github.com/mujahidul80/MI_Packaging_Pro_Releases) |
 | 16 | **⚡ [Ai2Psd_Pro](https://github.com/mujahidul80/Ai2Psd_Pro)** | Design Automation | Vector-to-layered PSD converter script for Adobe Illustrator (CS6–2026+) with 1-click Windows installer | [📦 View Repo](https://github.com/mujahidul80/Ai2Psd_Pro) |
 | 17 | **🎨 [Mujahidul Portfolio Theme](https://mujahidulib.blogspot.com)** | Blogger XML Theme | Custom portfolio theme integrating GitHub API, Behance RSS, 3-Way Theme Engine & Mobile UX | [🌐 Live Demo](https://mujahidulib.blogspot.com) |
+
+---
+
+### 📦 Adobe Illustrator 1-Click Release Showcase
+
+> **✨ [MI Packaging Pro — Official Releases (5.0)](https://github.com/mujahidul80/MI_Packaging_Pro_Releases)**  
+> 538+ Parametric Dielines • 3D Pizza & Mailer Lid Animation • Foil Line Layer • QR/Barcode • 58-Palette Colour Lab
+> `powershell
+> irm https://raw.githubusercontent.com/mujahidul80/MI_Packaging_Pro_Releases/main/install.ps1 | iex
+> `
 
 ---
 
